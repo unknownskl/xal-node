@@ -29,7 +29,7 @@
     "autoprefixer": "^10.7.1",
     "eslint": "^10",
     "eslint-config-next": "^16.5.1",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3"
   }
